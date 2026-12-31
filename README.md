@@ -210,5 +210,5 @@ Este proyecto está bajo la licencia MIT. Ver [LICENSE](LICENSE) para más detal
 
 ## Autor
 
-- **<German Quen>** — Desarrollo inicial
+- **German Quen** — Desarrollo inicial
 - Repositorio: [github.com/QUEN97/GestorGuardias](https://github.com/QUEN97/GestorGuardias)
