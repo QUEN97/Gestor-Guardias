@@ -1,0 +1,16 @@
+<resources>
+    <style name="Theme.GestorGuardias" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/olive_700</item>
+        <item name="colorOnPrimary">@color/bone_white</item>
+        <item name="colorSecondary">@color/olive_500</item>
+        <item name="colorOnSecondary">@color/bone_white</item>
+        <item name="android:colorBackground">@color/bone_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/bone_white</item>
+    </style>
+    <style name="Theme.GestorGuardias.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/olive_700</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.GestorGuardias</item>
+    </style>
+</resources>

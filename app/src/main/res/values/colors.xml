@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="olive_900">#2F3618</color>
+    <color name="olive_700">#556B2F</color>   <!-- Verde olivo principal -->
+    <color name="olive_500">#6B8E23</color>   <!-- Olivo más claro -->
+    <color name="olive_200">#C5D1A3</color>   <!-- Olivo suave -->
+    <color name="olive_50">#EEF2E2</color>    <!-- Fondo olivo muy claro -->
+
+    <!-- Neutros -->
+    <color name="bone_white">#F9F6F0</color>  <!-- Blanco hueso -->
+    <color name="bone_white_2">#F2EEE6</color>
+    <color name="text_primary">#2B2B2B</color>
+    <color name="text_secondary">#6E6E6E</color>
+    <color name="divider">#E0DDD5</color>
+
+    <!-- Acentos -->
+    <color name="amber_accent">#C9A227</color>
+    <color name="danger">#B35C5C</color>
+</resources>

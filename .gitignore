@@ -1,0 +1,33 @@
+# Gradle y compilación
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Configuración local del SDK
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+
+# Firma y contraseñas (CRÍTICO)
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# NDK (si aplica)
+.cxx/
+.externalNativeBuild/
